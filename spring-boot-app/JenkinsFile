@@ -9,7 +9,7 @@ pipeline {
     stage('Checkout') {
       steps {
         sh 'echo passed'
-        //git branch: 'main', url: 'https://github.com/onkar9k/cicd-project.git'
+        //git branch: 'main', url: 'github.com/onkar9k/cicd-project-2.0.git'
       }
     }
     stage('Build and Test') {
@@ -47,7 +47,7 @@ pipeline {
     }
     stage('Update Deployment File') {
         environment {
-            GIT_REPO_NAME = "cicd-project"
+            GIT_REPO_NAME = "cicd-project-2.0"
             GIT_USER_NAME = "onkar9k"
         }
         steps {
